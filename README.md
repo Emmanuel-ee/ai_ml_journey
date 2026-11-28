@@ -334,15 +334,15 @@ Cutting-edge research projects and novel AI applications.
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│          FOUNDATIONAL TIER (Get the Basics Right)      │
-├─────────────────────────────────────────────────────────┤
+│          FOUNDATIONAL TIER (Get the Basics Right)       │
+├─────────────────────────────────────────────────────-───┤
 │ [01] Mathematics for AI ⭐ START HERE!                  │
 │      ↓                                                  │
 │ [02] Scientific Computing & Data Tools                  │
 │      ↓                                                  │
 │ [03] Classical Machine Learning                         │
 │      ↓                                                  │
-│ [00] Micrograd: Build Autograd Engine ⚡               │
+│ [00] Micrograd: Build Autograd Engine ⚡                 │
 │      ↓                                                  │
 │ [04] Deep Learning & PyTorch                            │
 └─────────────────────────────────────────────────────────┘
@@ -350,18 +350,18 @@ Cutting-edge research projects and novel AI applications.
 ┌─────────────────────────────────────────────────────────┐
 │       SPECIALIZATION TIER (Choose Your Path)            │
 ├─────────────────────────────────────────────────────────┤
-│ ┌──────────────┐  ┌──────────────┐  ┌──────────────┐   │
-│ │ PERCEPTION   │  │  LANGUAGE    │  │ GENERATION   │   │
-│ │ & SIGNAL     │  │  & REASONING │  │ & CREATIVE   │   │
-│ ├──────────────┤  ├──────────────┤  ├──────────────┤   │
-│ │[05] Vision   │  │[06] NLP      │  │[08] Generative   │
-│ │[12] Signals  │  │[09] RAG/Agt  │  │[14] Olfaction    │
+│ ┌──────────────┐  ┌──────────────┐  ┌──────────────┐    │
+│ │ PERCEPTION   │  │  LANGUAGE    │  │ GENERATION   │    │
+│ │ & SIGNAL     │  │  & REASONING │  │ & CREATIVE   │    │
+│ ├──────────────┤  ├──────────────┤  ├──────────────┤    │
+│ │[05] Vision   │  │[06] NLP      │  │[08] Generative    │
+│ │[12] Signals  │  │[09] RAG/Agt  │  │[14] Olfaction     │
 │ │[14] Smell    │  │[10] TimeSeries   │[15] Touch        │
-│ │[15] Touch    │  │[11] MLOps    │  │[16] Taste        │
-│ │[16] Taste    │  │              │  │                  │
-│ │[07] Audio    │  │              │  │[17] Multisensory │
-│ │[13] Robotics │  │              │  │[18] Research     │
-│ └──────────────┘  └──────────────┘  └──────────────┘   │
+│ │[15] Touch    │  │[11] MLOps    │  │[16] Taste         │
+│ │[16] Taste    │  │              │  │                   │
+│ │[07] Audio    │  │              │  │[17] Multisensory  │
+│ │[13] Robotics │  │              │  │[18] Research      │
+│ └──────────────┘  └──────────────┘  └──────────────┘    │
 └─────────────────────────────────────────────────────────┘
                         ↓
 ┌─────────────────────────────────────────────────────────┐
@@ -494,39 +494,60 @@ pytest  # Run tests to verify installation
 
 ## 📊 Progress Tracking
 
-| Order | Module | Status | Focus Area | Key Deliverable |
-|-------|--------|--------|-----------|-----------------|
-| **TIER 1: FOUNDATIONS** |
-| 1 | 01 - Mathematics for AI | 🔄 In Progress | Fundamentals | Math fundamentals |
-| 2 | 02 - Scientific Computing | 🔄 In Progress | Fundamentals | Data manipulation skills |
-| 3 | 03 - Classical ML | 🔄 In Progress | Fundamentals | Traditional algorithms |
-| 4 | 00 - Micrograd | ✅ Complete | Fundamentals | Autograd engine + tests |
-| 5 | 04 - Deep Learning & PyTorch | 🔄 In Progress | Fundamentals | Neural networks |
-| **TIER 2: SPECIALIZATIONS** |
-| 6a | 05 - Computer Vision | 🔄 In Progress | Perception | Image processing projects |
-| 6b | 07 - Speech & Audio AI | 🔄 In Progress | Perception | Audio processing projects |
-| 6c | 12 - Signal Processing & Electronics | 🔄 In Progress | Perception | Signal processing projects |
-| 6d | 13 - Robotics & Embodied AI | 🔄 In Progress | Perception | Robotic applications |
-| 6e | 14 - Artificial Olfaction | 🔄 In Progress | Perception | Smell detection systems |
-| 6f | 15 - Artificial Touch | 🔄 In Progress | Perception | Tactile sensing |
-| 6g | 16 - Artificial Taste | 🔄 In Progress | Perception | Chemical sensing |
-| 7a | 06 - NLP & Transformers | 🔄 In Progress | Language | LLM applications |
-| 7b | 09 - RAG & AI Agents | 🔄 In Progress | Language | Knowledge-aware systems |
-| 7c | 10 - Time Series & Tensor Data | 🔄 In Progress | Language | Forecasting projects |
-| 7d | 11 - Production AI & MLOps | 🔄 In Progress | Language | Deployment pipelines |
-| 8a | 08 - Generative & Multimodal AI | 🔄 In Progress | Generation | Creative AI projects |
-| **TIER 3: ADVANCED** |
-| 9 | 17 - Multisensory Intelligence | 🔄 In Progress | Integration | Multi-modal systems |
-| 10 | 18 - Original Applied AI Research | 🔄 In Progress | Innovation | Research publications |
+### Tier 1: Foundational Modules (Required for Everyone)
+
+| # | Module ID | Module Name | Status | Key Deliverable |
+|---|-----------|-------------|--------|-----------------|
+| 1 | 01 | Mathematics for AI ⭐ | 🔄 In Progress | Math fundamentals |
+| 2 | 02 | Scientific Computing & Data | 🔄 In Progress | Data manipulation skills |
+| 3 | 03 | Classical Machine Learning | 🔄 In Progress | Traditional algorithms |
+| 4 | 00 | Micrograd: Autograd Engine ⚡ | ✅ Complete | Autograd engine + tests |
+| 5 | 04 | Deep Learning & PyTorch | 🔄 In Progress | Neural networks |
+
+### Tier 2: Specialization Modules (Choose 2-3)
+
+#### Perception & Physical Interaction (7 modules)
+
+| # | Module ID | Module Name | Status | Key Deliverable |
+|---|-----------|-------------|--------|-----------------|
+| 6a | 05 | Computer Vision | 🔄 In Progress | Image processing projects |
+| 6b | 07 | Speech & Audio AI | 🔄 In Progress | Audio processing projects |
+| 6c | 12 | Signal Processing & Electronics | 🔄 In Progress | Signal processing projects |
+| 6d | 13 | Robotics & Embodied AI | 🔄 In Progress | Robotic applications |
+| 6e | 14 | Artificial Olfaction 👃 | 🔄 In Progress | Smell detection systems |
+| 6f | 15 | Artificial Touch 🤚 | 🔄 In Progress | Tactile sensing |
+| 6g | 16 | Artificial Taste 👅 | 🔄 In Progress | Chemical sensing |
+
+#### Language & Reasoning (4 modules)
+
+| # | Module ID | Module Name | Status | Key Deliverable |
+|---|-----------|-------------|--------|-----------------|
+| 7a | 06 | NLP, Transformers & LLMs | 🔄 In Progress | LLM applications |
+| 7b | 09 | RAG & AI Agents | 🔄 In Progress | Knowledge-aware systems |
+| 7c | 10 | Time Series & Tensor Data | 🔄 In Progress | Forecasting projects |
+| 7d | 11 | Production AI & MLOps | 🔄 In Progress | Deployment pipelines |
+
+#### Generation & Creativity (1 module)
+
+| # | Module ID | Module Name | Status | Key Deliverable |
+|---|-----------|-------------|--------|-----------------|
+| 8a | 08 | Generative & Multimodal AI | 🔄 In Progress | Creative AI projects |
+
+### Tier 3: Advanced Integration & Research (2 modules)
+
+| # | Module ID | Module Name | Status | Key Deliverable |
+|---|-----------|-------------|--------|-----------------|
+| 9 | 17 | Multisensory Intelligence | 🔄 In Progress | Multi-modal systems |
+| 10 | 18 | Original Applied AI Research | 🔄 In Progress | Research publications |
 
 ---
 
 ## 🎓 Key Concepts Map
 
 ```
-┌──────────────────────────────────────────────────────────────┐
+┌─────────────────────────────────────────────────────────────┐
 │          TIER 1: FOUNDATIONS & CORE CONCEPTS                │
-├──────────────────────────────────────────────────────────────┤
+├─────────────────────────────────────────────────────────────┤
 │ ┌──────────────┐    ┌──────────────┐    ┌──────────────┐    │
 │ │   MATH       │    │  DATA TOOLS  │    │   CLASSICAL  │    │
 │ │              │    │              │    │      ML      │    │
@@ -535,19 +556,19 @@ pytest  # Run tests to verify installation
 │ │• Probability │    │• Matplotlib  │    │• Clustering  │    │
 │ │• Optimization│    │• Viz Skills  │    │• Ensembles   │    │
 │ └──────────────┘    └──────────────┘    └──────────────┘    │
-│           ↓                                      ↓            │
-│        MICROGRAD ⚡: See it All Come Together            │
-│           ↓                                      ↓            │
+│           ↓                                      ↓          │
+│        MICROGRAD ⚡: See it All Come Together                │
+│           ↓                                      ↓          │
 │ ┌──────────────────────────────────────────────────────┐    │
 │ │      DEEP LEARNING & PYTORCH                         │    │
-│ │  (Neural networks, CNNs, RNNs, Transformers)        │    │
+│ │  (Neural networks, CNNs, RNNs, Transformers)         │    │
 │ └──────────────────────────────────────────────────────┘    │
-└──────────────────────────────────────────────────────────────┘
+└─────────────────────────────────────────────────────────────┘
                             ↓
 ┌──────────────────────────────────────────────────────────────┐
 │         TIER 2: SPECIALIZED DOMAINS                          │
 ├──────────────────────────────────────────────────────────────┤
-│                                                               │
+│                                                              │
 │  PERCEPTION           LANGUAGE & REASONING    GENERATION     │
 │  ────────────         ──────────────────      ──────────     │
 │  • Vision [05]        • NLP [06]              • GAN/VAE [08] │
@@ -555,10 +576,10 @@ pytest  # Run tests to verify installation
 │  • Signals [12]       • Time Series [10]      • Text-to-Image│
 │  • Robotics [13]      • MLOps [11]                           │
 │  • Smell [14]                                                │
-│  • Touch [15]         SPECIALIZED INTEGRATION:              │
+│  • Touch [15]         SPECIALIZED INTEGRATION:               │
 │  • Taste [16]         • Multimodal [17]                      │
 │                       • Research [18]                        │
-│                                                               │
+│                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
