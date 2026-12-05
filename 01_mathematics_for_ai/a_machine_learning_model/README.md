@@ -1,0 +1,1 @@
+MISSION: To teach a computer to predict the price of a house based on its size
